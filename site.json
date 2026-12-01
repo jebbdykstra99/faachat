@@ -1,0 +1,930 @@
+{
+  "siteId": "faachat",
+  "name": "faachat",
+  "domain": "faachat.com",
+  "tagline": "Airspace, safety, and the rulebook.",
+  "composePlaceholder": "Cite a rule, a docket, or a NAS status item.",
+  "earlyWelcome": false,
+  "earlyWelcomeCopy": "You're early. This room is live but unfinished. Bring a rule, a NAS status item, or a sourced safety question. This room is not the FAA.",
+  "dms": true,
+  "preview": true,
+  "noindex": true,
+  "robots": "noindex, nofollow",
+  "emptyState": "Pick a nest or share a sourced airspace question. Independent room, not the FAA. Sign in to post. Reading is free. Preview.",
+  "honesty": "Independent room, not the FAA, not a government site, preview",
+  "trustBlurb": "Independent airspace and rulebook room. Not affiliated with the FAA or any U.S. government agency. Reading is free. Posting in the room requires an account, and every account holder must be 18 or older. Preview.",
+  "theme": {
+    "bg": "#000000",
+    "surface": "#16181c",
+    "nav-bg": "#000000",
+    "nav-text": "#71767b",
+    "nav-hover": "#e7e9ea",
+    "nav-active": "#e7e9ea",
+    "text": "#e7e9ea",
+    "text-muted": "#71767b",
+    "text-light": "#71767b",
+    "accent": "#FFB000",
+    "accent-dark": "#CC8C00",
+    "teal": "#FFB000",
+    "silver": "#71767b",
+    "border": "#2f3336",
+    "avatarColors": [
+      "#FFB000",
+      "#CC8C00",
+      "#0a0a0c",
+      "#e7e9ea",
+      "#2f3336",
+      "#7A5200"
+    ]
+  },
+  "places": [
+    {
+      "tag": "Explore",
+      "title": "NAS Status",
+      "snippet": "Ground Stops, Ground Delay Programs, and other traffic management initiatives, with outbound citation to the official FAA NAS Status board."
+    },
+    {
+      "tag": "Explore",
+      "title": "Hubs and TRACONs",
+      "snippet": "Facility-level airspace talk: major hubs, TRACONs, and Centers, using nominative facility identifiers."
+    },
+    {
+      "tag": "Explore",
+      "title": "ATC Staffing",
+      "snippet": "Controller hiring, Academy training, and facility certification time."
+    },
+    {
+      "tag": "Explore",
+      "title": "Airworthiness",
+      "snippet": "Airworthiness Directives and continued operational safety under 14 CFR Part 39."
+    },
+    {
+      "tag": "Explore",
+      "title": "Certification",
+      "snippet": "Type certificates, production certificates, and Organization Designation Authorization oversight."
+    },
+    {
+      "tag": "Explore",
+      "title": "Rule Dockets",
+      "snippet": "Federal Register actions and the current eCFR display of Title 14."
+    },
+    {
+      "tag": "Explore",
+      "title": "Small UAS",
+      "snippet": "14 CFR Part 107, visual line of sight, waivers, and Beyond Visual Line of Sight rulemaking."
+    },
+    {
+      "tag": "Explore",
+      "title": "Powered Lift",
+      "snippet": "14 CFR Part 194, powered-lift pilot qualification, and eVTOL integration into the National Airspace System."
+    },
+    {
+      "tag": "Explore",
+      "title": "Runway Safety",
+      "snippet": "Incursion categories and surface surveillance systems such as ASDE-X and ASSC."
+    },
+    {
+      "tag": "Explore",
+      "title": "ADS-B and Transponders",
+      "snippet": "14 CFR 91.225 and 14 CFR 91.215."
+    },
+    {
+      "tag": "Explore",
+      "title": "NOTAMs",
+      "snippet": "Notices to Airmen, briefing friction, and official modernization status."
+    },
+    {
+      "tag": "Explore",
+      "title": "FAA and NTSB",
+      "snippet": "Investigation, probable cause, safety recommendations, and the separate FAA rule and enforcement role."
+    }
+  ],
+  "topics": [
+    {
+      "tag": "Explore",
+      "title": "NAS Status",
+      "snippet": "Ground Stops, Ground Delay Programs, and other traffic management initiatives, with outbound citation to the official FAA NAS Status board."
+    },
+    {
+      "tag": "Explore",
+      "title": "Hubs and TRACONs",
+      "snippet": "Facility-level airspace talk: major hubs, TRACONs, and Centers, using nominative facility identifiers."
+    },
+    {
+      "tag": "Explore",
+      "title": "ATC Staffing",
+      "snippet": "Controller hiring, Academy training, and facility certification time."
+    },
+    {
+      "tag": "Explore",
+      "title": "Airworthiness",
+      "snippet": "Airworthiness Directives and continued operational safety under 14 CFR Part 39."
+    },
+    {
+      "tag": "Explore",
+      "title": "Certification",
+      "snippet": "Type certificates, production certificates, and Organization Designation Authorization oversight."
+    },
+    {
+      "tag": "Explore",
+      "title": "Rule Dockets",
+      "snippet": "Federal Register actions and the current eCFR display of Title 14."
+    },
+    {
+      "tag": "Explore",
+      "title": "Small UAS",
+      "snippet": "14 CFR Part 107, visual line of sight, waivers, and Beyond Visual Line of Sight rulemaking."
+    },
+    {
+      "tag": "Explore",
+      "title": "Powered Lift",
+      "snippet": "14 CFR Part 194, powered-lift pilot qualification, and eVTOL integration into the National Airspace System."
+    },
+    {
+      "tag": "Explore",
+      "title": "Runway Safety",
+      "snippet": "Incursion categories and surface surveillance systems such as ASDE-X and ASSC."
+    },
+    {
+      "tag": "Explore",
+      "title": "ADS-B and Transponders",
+      "snippet": "14 CFR 91.225 and 14 CFR 91.215."
+    },
+    {
+      "tag": "Explore",
+      "title": "NOTAMs",
+      "snippet": "Notices to Airmen, briefing friction, and official modernization status."
+    },
+    {
+      "tag": "Explore",
+      "title": "FAA and NTSB",
+      "snippet": "Investigation, probable cause, safety recommendations, and the separate FAA rule and enforcement role."
+    }
+  ],
+  "stories": {
+    "enabled": false,
+    "maxSeconds": 15,
+    "maxBytes": 8000000
+  },
+  "seedNote": "sample, not mixed into the live feed",
+  "rail": {
+    "kind": "outbound",
+    "title": "Room Brief",
+    "kicker": "Preview",
+    "maxCards": 3,
+    "meta": "Independent, not the FAA, preview, noindex",
+    "footer": "Independent airspace and rulebook room operated by SubX, LLC. Not affiliated with, endorsed by, or operated by the FAA or any U.S. government agency.",
+    "fact": {
+      "tag": "FACT",
+      "headline": "Not the FAA.",
+      "body": "faachat.com is an independent community room operated by SubX, LLC for talk about U.S. airspace, aviation safety, and the aviation rulebook. It is not affiliated with, endorsed by, or operated by the Federal Aviation Administration or any U.S. government agency. Official status, directives, and forms stay on faa.gov, nasstatus.faa.gov, and other official sites."
+    },
+    "outbound": [
+      {
+        "tag": "NAS",
+        "headline": "FAA National Airspace System Status",
+        "url": "https://nasstatus.faa.gov/",
+        "snippet": "Official FAA board for Ground Stops, Ground Delay Programs, and other traffic management initiatives. Outbound only.",
+        "meta": "Official, verified November 30, 2026 (MT), HTTP 200"
+      },
+      {
+        "tag": "Rules",
+        "headline": "eCFR Title 14, Aeronautics and Space",
+        "url": "https://www.ecfr.gov/current/title-14",
+        "snippet": "Current display of the Federal Aviation Regulations. eCFR labels this display authoritative but unofficial. Outbound only.",
+        "meta": "Official display, verified November 30, 2026 (MT), HTTP 200"
+      },
+      {
+        "tag": "Safety board",
+        "headline": "National Transportation Safety Board",
+        "url": "https://www.ntsb.gov/",
+        "snippet": "Independent U.S. agency that investigates civil aviation accidents and issues safety recommendations. Outbound only. Not the FAA.",
+        "meta": "Official, verified November 30, 2026 (MT), HTTP 200"
+      }
+    ],
+    "porch": {
+      "prompt": "What sourced airspace, safety, or rulebook question are you bringing in?",
+      "dwellMs": 9000,
+      "options": [
+        "Airspace",
+        "Safety",
+        "The rulebook"
+      ]
+    }
+  },
+  "nestGroups": [
+    {
+      "label": "Airspace",
+      "parents": [
+        "nas-status",
+        "hubs-tracons",
+        "atc-staffing",
+        "notams"
+      ]
+    },
+    {
+      "label": "Safety",
+      "parents": [
+        "runway-safety",
+        "airworthiness",
+        "adsb-transponder",
+        "faa-ntsb"
+      ]
+    },
+    {
+      "label": "Rulebook",
+      "parents": [
+        "certification",
+        "rule-dockets",
+        "uas",
+        "powered-lift",
+        "aircraft-types"
+      ]
+    }
+  ],
+  "nests": [
+    {
+      "slug": "nas-status",
+      "label": "NAS Status",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Ground Stops, Ground Delay Programs, and related traffic management initiatives.",
+      "nav": true,
+      "defaultTopic": true,
+      "empty": "No NAS Status threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "atc-staffing",
+      "label": "ATC Staffing",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Hiring targets, Academy pipeline, and facility certification.",
+      "nav": true,
+      "defaultTopic": true,
+      "empty": "No ATC Staffing threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "runway-safety",
+      "label": "Runway Safety",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Incursions, surface surveillance, and airport movement-area talk.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No Runway Safety threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "airworthiness",
+      "label": "Airworthiness",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "14 CFR Part 39 directives and continued operational safety.",
+      "nav": true,
+      "defaultTopic": true,
+      "empty": "No Airworthiness threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "certification",
+      "label": "Certification",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "14 CFR Part 21 type and production approval, plus ODA oversight.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No Certification threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "rule-dockets",
+      "label": "Rule Dockets",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Federal Register dockets and eCFR Title 14.",
+      "nav": true,
+      "defaultTopic": true,
+      "empty": "No Rule Dockets threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "uas",
+      "label": "Small UAS",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "14 CFR Part 107 and Beyond Visual Line of Sight rulemaking.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No Small UAS threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "powered-lift",
+      "label": "Powered Lift",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "14 CFR Part 194 and eVTOL pilot qualification.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No Powered Lift threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "adsb-transponder",
+      "label": "ADS-B and Transponders",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "14 CFR 91.225 and 14 CFR 91.215.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No ADS-B and Transponders threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "notams",
+      "label": "NOTAMs",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Notices to Airmen and official system modernization.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No NOTAMs threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "faa-ntsb",
+      "label": "FAA and NTSB",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Roles, probable cause, recommendations, and appeals.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No FAA and NTSB threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "hubs-tracons",
+      "label": "Hubs and TRACONs",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Facility-level airspace threads.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No Hubs and TRACONs threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "aircraft-types",
+      "label": "Aircraft Types",
+      "parent": null,
+      "kind": "theme",
+      "blurb": "Type-design and fleet-family safety and certification talk, not a manufacturer fan desk.",
+      "nav": true,
+      "defaultTopic": false,
+      "empty": "No Aircraft Types threads yet. Cite a rule or a NAS status item.",
+      "softLocks": [
+        "not the FAA",
+        "no legal advice",
+        "no official interpretation"
+      ]
+    },
+    {
+      "slug": "n90",
+      "label": "New York TRACON (N90)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier New York TRACON (N90).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No New York TRACON (N90) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "sct",
+      "label": "Southern California TRACON (SCT)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier Southern California TRACON (SCT).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Southern California TRACON (SCT) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "nct",
+      "label": "Northern California TRACON (NCT)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier Northern California TRACON (NCT).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Northern California TRACON (NCT) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "pct",
+      "label": "Potomac TRACON (PCT)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier Potomac TRACON (PCT).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Potomac TRACON (PCT) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "a80",
+      "label": "Atlanta TRACON (A80)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier Atlanta TRACON (A80).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Atlanta TRACON (A80) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "c90",
+      "label": "Chicago TRACON (C90)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier Chicago TRACON (C90).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Chicago TRACON (C90) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "d10",
+      "label": "Dallas-Fort Worth TRACON (D10)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier Dallas-Fort Worth TRACON (D10).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Dallas-Fort Worth TRACON (D10) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "i90",
+      "label": "Houston TRACON (I90)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier Houston TRACON (I90).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Houston TRACON (I90) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "zny",
+      "label": "New York Center (ZNY)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier New York Center (ZNY).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No New York Center (ZNY) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "zla",
+      "label": "Los Angeles Center (ZLA)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier Los Angeles Center (ZLA).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Los Angeles Center (ZLA) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "zdc",
+      "label": "Washington Center (ZDC)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier Washington Center (ZDC).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Washington Center (ZDC) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "zau",
+      "label": "Chicago Center (ZAU)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier Chicago Center (ZAU).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Chicago Center (ZAU) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "ztl",
+      "label": "Atlanta Center (ZTL)",
+      "parent": "hubs-tracons",
+      "kind": "topic",
+      "blurb": "Facility-level airspace talk using the nominative identifier Atlanta Center (ZTL).",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Atlanta Center (ZTL) threads yet. Cite a status board or a public facility item.",
+      "softLocks": [
+        "nominative identifier only",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "transport",
+      "label": "Transport category",
+      "parent": "aircraft-types",
+      "kind": "topic",
+      "blurb": "Transport category: type-design and fleet-family safety and certification talk.",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Transport category threads yet. Cite a directive or a type-design source.",
+      "softLocks": [
+        "not a manufacturer fan desk",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "general-aviation",
+      "label": "General aviation",
+      "parent": "aircraft-types",
+      "kind": "topic",
+      "blurb": "General aviation: type-design and fleet-family safety and certification talk.",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No General aviation threads yet. Cite a directive or a type-design source.",
+      "softLocks": [
+        "not a manufacturer fan desk",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "rotorcraft",
+      "label": "Rotorcraft",
+      "parent": "aircraft-types",
+      "kind": "topic",
+      "blurb": "Rotorcraft: type-design and fleet-family safety and certification talk.",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Rotorcraft threads yet. Cite a directive or a type-design source.",
+      "softLocks": [
+        "not a manufacturer fan desk",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "powered-lift-types",
+      "label": "Powered-lift types",
+      "parent": "aircraft-types",
+      "kind": "topic",
+      "blurb": "Powered-lift types: type-design and fleet-family safety and certification talk.",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No Powered-lift types threads yet. Cite a directive or a type-design source.",
+      "softLocks": [
+        "not a manufacturer fan desk",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "part-39",
+      "label": "14 CFR Part 39",
+      "parent": "rule-dockets",
+      "kind": "topic",
+      "blurb": "Rule docket talk under 14 CFR Part 39.",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No 14 CFR Part 39 threads yet. Cite the eCFR display or a Federal Register item.",
+      "softLocks": [
+        "no legal advice",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "part-21",
+      "label": "14 CFR Part 21",
+      "parent": "rule-dockets",
+      "kind": "topic",
+      "blurb": "Rule docket talk under 14 CFR Part 21.",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No 14 CFR Part 21 threads yet. Cite the eCFR display or a Federal Register item.",
+      "softLocks": [
+        "no legal advice",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "part-91",
+      "label": "14 CFR Part 91",
+      "parent": "rule-dockets",
+      "kind": "topic",
+      "blurb": "Rule docket talk under 14 CFR Part 91.",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No 14 CFR Part 91 threads yet. Cite the eCFR display or a Federal Register item.",
+      "softLocks": [
+        "no legal advice",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "part-107",
+      "label": "14 CFR Part 107",
+      "parent": "rule-dockets",
+      "kind": "topic",
+      "blurb": "Rule docket talk under 14 CFR Part 107.",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No 14 CFR Part 107 threads yet. Cite the eCFR display or a Federal Register item.",
+      "softLocks": [
+        "no legal advice",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "part-183",
+      "label": "14 CFR Part 183",
+      "parent": "rule-dockets",
+      "kind": "topic",
+      "blurb": "Rule docket talk under 14 CFR Part 183.",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No 14 CFR Part 183 threads yet. Cite the eCFR display or a Federal Register item.",
+      "softLocks": [
+        "no legal advice",
+        "not the FAA"
+      ]
+    },
+    {
+      "slug": "part-194",
+      "label": "14 CFR Part 194",
+      "parent": "rule-dockets",
+      "kind": "topic",
+      "blurb": "Rule docket talk under 14 CFR Part 194.",
+      "nav": false,
+      "defaultTopic": false,
+      "empty": "No 14 CFR Part 194 threads yet. Cite the eCFR display or a Federal Register item.",
+      "softLocks": [
+        "no legal advice",
+        "not the FAA"
+      ]
+    }
+  ],
+  "taxonomy": {
+    "version": 1,
+    "name": "Airspace and rulebook",
+    "symbolPrefix": "#",
+    "topics": [
+      {
+        "id": "nas-status",
+        "label": "NAS Status",
+        "kind": "theme",
+        "blurb": "Ground Stops, Ground Delay Programs, and related traffic management initiatives.",
+        "followDefault": true,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "nas-status"
+      },
+      {
+        "id": "atc-staffing",
+        "label": "ATC Staffing",
+        "kind": "theme",
+        "blurb": "Hiring targets, Academy pipeline, and facility certification.",
+        "followDefault": true,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "atc-staffing"
+      },
+      {
+        "id": "runway-safety",
+        "label": "Runway Safety",
+        "kind": "theme",
+        "blurb": "Incursions, surface surveillance, and airport movement-area talk.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "runway-safety"
+      },
+      {
+        "id": "airworthiness",
+        "label": "Airworthiness",
+        "kind": "theme",
+        "blurb": "14 CFR Part 39 directives and continued operational safety.",
+        "followDefault": true,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "airworthiness"
+      },
+      {
+        "id": "certification",
+        "label": "Certification",
+        "kind": "theme",
+        "blurb": "14 CFR Part 21 type and production approval, plus ODA oversight.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "certification"
+      },
+      {
+        "id": "rule-dockets",
+        "label": "Rule Dockets",
+        "kind": "theme",
+        "blurb": "Federal Register dockets and eCFR Title 14.",
+        "followDefault": true,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "rule-dockets"
+      },
+      {
+        "id": "uas",
+        "label": "Small UAS",
+        "kind": "theme",
+        "blurb": "14 CFR Part 107 and Beyond Visual Line of Sight rulemaking.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "uas"
+      },
+      {
+        "id": "powered-lift",
+        "label": "Powered Lift",
+        "kind": "theme",
+        "blurb": "14 CFR Part 194 and eVTOL pilot qualification.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "powered-lift"
+      },
+      {
+        "id": "adsb-transponder",
+        "label": "ADS-B and Transponders",
+        "kind": "theme",
+        "blurb": "14 CFR 91.225 and 14 CFR 91.215.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "adsb-transponder"
+      },
+      {
+        "id": "notams",
+        "label": "NOTAMs",
+        "kind": "theme",
+        "blurb": "Notices to Airmen and official system modernization.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "notams"
+      },
+      {
+        "id": "faa-ntsb",
+        "label": "FAA and NTSB",
+        "kind": "theme",
+        "blurb": "Roles, probable cause, recommendations, and appeals.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "faa-ntsb"
+      },
+      {
+        "id": "hubs-tracons",
+        "label": "Hubs and TRACONs",
+        "kind": "theme",
+        "blurb": "Facility-level airspace threads.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "hubs-tracons"
+      },
+      {
+        "id": "aircraft-types",
+        "label": "Aircraft Types",
+        "kind": "theme",
+        "blurb": "Type-design and fleet-family safety and certification talk, not a manufacturer fan desk.",
+        "followDefault": false,
+        "adminSeed": true,
+        "status": "active",
+        "nestSlug": "aircraft-types"
+      }
+    ],
+    "defaultWatchlist": [
+      "nas-status",
+      "airworthiness",
+      "rule-dockets",
+      "atc-staffing"
+    ],
+    "notes": "Followable airspace, safety, and rulebook desks. Independent room, not the FAA."
+  },
+  "v": 1,
+  "cacheBust": 1,
+  "redditCrosspost": false,
+  "imageUploads": false,
+  "pixel": false,
+  "fork": false,
+  "whoMark": true,
+  "minAge": 18,
+  "accountsOpen": true,
+  "features": {
+    "following": true,
+    "notifs": true
+  },
+  "skin": {
+    "avatarInitials": "FC",
+    "bioDefault": "Airspace, safety, and the rulebook. Not the FAA.",
+    "exploreEmpty": "Nothing in this airspace room matched that.",
+    "profileEmpty": "No posts yet. Cite a rule or a NAS status board, or ask the room.",
+    "guestHandle": "guestfc",
+    "taglineH1": "true",
+    "regNamePlaceholder": "A faachat handle"
+  }
+}

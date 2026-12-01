@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "name": "Airspace and rulebook",
+  "symbolPrefix": "#",
+  "topics": [
+    {
+      "id": "nas-status",
+      "label": "NAS Status",
+      "kind": "theme",
+      "blurb": "Ground Stops, Ground Delay Programs, and related traffic management initiatives.",
+      "followDefault": true,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "nas-status"
+    },
+    {
+      "id": "atc-staffing",
+      "label": "ATC Staffing",
+      "kind": "theme",
+      "blurb": "Hiring targets, Academy pipeline, and facility certification.",
+      "followDefault": true,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "atc-staffing"
+    },
+    {
+      "id": "runway-safety",
+      "label": "Runway Safety",
+      "kind": "theme",
+      "blurb": "Incursions, surface surveillance, and airport movement-area talk.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "runway-safety"
+    },
+    {
+      "id": "airworthiness",
+      "label": "Airworthiness",
+      "kind": "theme",
+      "blurb": "14 CFR Part 39 directives and continued operational safety.",
+      "followDefault": true,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "airworthiness"
+    },
+    {
+      "id": "certification",
+      "label": "Certification",
+      "kind": "theme",
+      "blurb": "14 CFR Part 21 type and production approval, plus ODA oversight.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "certification"
+    },
+    {
+      "id": "rule-dockets",
+      "label": "Rule Dockets",
+      "kind": "theme",
+      "blurb": "Federal Register dockets and eCFR Title 14.",
+      "followDefault": true,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "rule-dockets"
+    },
+    {
+      "id": "uas",
+      "label": "Small UAS",
+      "kind": "theme",
+      "blurb": "14 CFR Part 107 and Beyond Visual Line of Sight rulemaking.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "uas"
+    },
+    {
+      "id": "powered-lift",
+      "label": "Powered Lift",
+      "kind": "theme",
+      "blurb": "14 CFR Part 194 and eVTOL pilot qualification.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "powered-lift"
+    },
+    {
+      "id": "adsb-transponder",
+      "label": "ADS-B and Transponders",
+      "kind": "theme",
+      "blurb": "14 CFR 91.225 and 14 CFR 91.215.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "adsb-transponder"
+    },
+    {
+      "id": "notams",
+      "label": "NOTAMs",
+      "kind": "theme",
+      "blurb": "Notices to Airmen and official system modernization.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "notams"
+    },
+    {
+      "id": "faa-ntsb",
+      "label": "FAA and NTSB",
+      "kind": "theme",
+      "blurb": "Roles, probable cause, recommendations, and appeals.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "faa-ntsb"
+    },
+    {
+      "id": "hubs-tracons",
+      "label": "Hubs and TRACONs",
+      "kind": "theme",
+      "blurb": "Facility-level airspace threads.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "hubs-tracons"
+    },
+    {
+      "id": "aircraft-types",
+      "label": "Aircraft Types",
+      "kind": "theme",
+      "blurb": "Type-design and fleet-family safety and certification talk, not a manufacturer fan desk.",
+      "followDefault": false,
+      "adminSeed": true,
+      "status": "active",
+      "nestSlug": "aircraft-types"
+    }
+  ],
+  "defaultWatchlist": [
+    "nas-status",
+    "airworthiness",
+    "rule-dockets",
+    "atc-staffing"
+  ],
+  "notes": "Followable airspace, safety, and rulebook desks. Independent room, not the FAA."
+}
