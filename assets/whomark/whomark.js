@@ -16,7 +16,7 @@
   }
   function fill(tpl, names) {
     var n = namesText(names);
-    return n ? String(tpl).split('{names}').join(n) : String(tpl).replace(/[\s:,(\u2013-]*\{names\}\)?/g, '');
+    return n ? String(tpl).split('{names}').join(n) : String(tpl).replace(/[\s:,(–-]*\{names\}\)?/g, '');
   }
   function tierCfg(tier) { return (CFG.tiers && Object.prototype.hasOwnProperty.call(CFG.tiers, tier)) ? CFG.tiers[tier] : null; }
   function spriteHref(id) { return CFG.sprite + (CFG.version ? '?v=' + CFG.version : '') + '#' + id; }
