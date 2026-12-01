@@ -37,7 +37,9 @@
       "#7A5200"
     ],
     "accentLight": "#974f00",
-    "accentDark": "#ffb000"
+    "accentDark": "#ffb000",
+    "accentFill": "#ffb000",
+    "accentOn": "#0f1419"
   },
   "places": [
     {
