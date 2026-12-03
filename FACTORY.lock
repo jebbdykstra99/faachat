@@ -4,13 +4,13 @@
   "room": "faachat",
   "siteId": "faachat",
   "files": {
-    "factory.js": "92f1f39d16a17beb25e189e277fd66c118cbb9959db6de430db98d974e0e9915",
+    "factory.js": "158234498149f86390e9210d50f0225b054ad86fae88b8ebae941b0c511db1d5",
     "factory-md.js": "d1dbb193af36b0da7bca3322bc35d521bf7936126d4fe1826fee78a1a69a34e6",
     "factory-more.js": "bd2523a786babb49b55a35c864285d8aa45b7f9e8bba9e199c0c1490905bd43f",
     "factory-discover.js": "13f27ef9a785fa4c18a2e87478bcae698e479d7139282ab691362dd898918820",
     "rooms-directory.json": "b9c0499d320d8e3798c6c01b4daef3655eddebdd313306d8b4f418fe0f04dd69",
     "styles.css": "ba566f1078e2faafd7227ffceaa7d8636f20342d61f36338c5f3f63995c57458",
-    "factory-shell.css": "197d0a264d55d54a963007f32bd3ed16b5ba48bc7908ecfbd9c2025f4f6e1707",
+    "factory-shell.css": "68b63e2bd3f0fc1e547298ee963a6940197c07087bbcea198897fdb12e1b6abc",
     "assets/whomark/corner-ai.png": "69abad03d1d590d55b84137ac01e94c0f808f0078da49c726bad14c7339ff87f",
     "assets/whomark/corner-human.png": "d5d61125d767c4ef8149176bd45fa4948d1e8565efd0461b4c983742637958bc",
     "assets/whomark/corner-hybrid.png": "aa256bb87f3e5c3844c86f6cd471631d68c57b511f3da00b3e190525674dee44",
@@ -24,5 +24,5 @@
     "takedown.js"
   ],
   "exceptions": "see subx-factory EXCEPTIONS.md",
-  "stampedAt": "2026-12-03T14:45:03Z"
+  "stampedAt": "2026-12-03T15:11:38Z"
 }
