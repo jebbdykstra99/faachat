@@ -23,9 +23,9 @@
     "text": "#e7e9ea",
     "text-muted": "#71767b",
     "text-light": "#71767b",
-    "accent": "#FFB000",
-    "accent-dark": "#CC8C00",
-    "teal": "#FFB000",
+    "accent": "#bc8200",
+    "accent-dark": "#906300",
+    "teal": "#bc8200",
     "silver": "#71767b",
     "border": "#2f3336",
     "avatarColors": [
@@ -36,9 +36,9 @@
       "#2f3336",
       "#7A5200"
     ],
-    "accentLight": "#974f00",
+    "accentLight": "#906300",
     "accentDark": "#ffb000",
-    "accentFill": "#ffb000",
+    "accentFill": "#bc8200",
     "accentOn": "#0f1419"
   },
   "places": [
@@ -930,5 +930,72 @@
     "guestHandle": "guestfc",
     "taglineH1": "true",
     "regNamePlaceholder": "A faachat handle"
+  },
+  "heroImages": {
+    "interval": 7000,
+    "backsplash": "#2b1d00",
+    "scrim": "linear-gradient(180deg, rgba(43,29,0,.06) 0%, rgba(43,29,0,.04) 45%, rgba(43,29,0,.16) 75%, rgba(30,20,0,.34) 100%)",
+    "items": [
+      {
+        "id": "fa01",
+        "src": "/assets/hero/fa01-atlanta-tower-sunset-1200.webp",
+        "srcSm": "/assets/hero/fa01-atlanta-tower-sunset-600.webp",
+        "fallback": "/assets/hero/fa01-atlanta-tower-sunset-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "30% 45%",
+        "alt": "The air traffic control tower at Atlanta Hartsfield-Jackson at sunset, with airliners parked along the concourses.",
+        "credit": "formulanone",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ControlTowerATL-Sunset-Dec2012_%2833297413075%29.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "fa02",
+        "src": "/assets/hero/fa02-a220-final-approach-1200.webp",
+        "srcSm": "/assets/hero/fa02-a220-final-approach-600.webp",
+        "fallback": "/assets/hero/fa02-a220-final-approach-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 40%",
+        "alt": "An Airbus A220 on final approach to Boston Logan in late afternoon light.",
+        "credit": "4300streetcar",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_A220-100_N101DU_on_final_approach_to_Boston_Dec_2024.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "fa03",
+        "src": "/assets/hero/fa03-haneda-tower-1200.webp",
+        "srcSm": "/assets/hero/fa03-haneda-tower-600.webp",
+        "fallback": "/assets/hero/fa03-haneda-tower-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "60% 45%",
+        "alt": "An airliner flying past the control tower at Tokyo Haneda Airport at dusk.",
+        "credit": "Takayuki Suzuki",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haneda_Airport_control_tower_%2816262012210%29.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "fa04",
+        "src": "/assets/hero/fa04-runway-twilight-1200.webp",
+        "srcSm": "/assets/hero/fa04-runway-twilight-600.webp",
+        "fallback": "/assets/hero/fa04-runway-twilight-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 55%",
+        "alt": "Runway lights glowing under a twilight sky at Osaka Kansai International Airport.",
+        "credit": "Ken H.",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twilight_take_off_at_Osaka_Kansai_International_Airport.jpg",
+        "modified": "cropped"
+      }
+    ]
   }
 }
