@@ -19,7 +19,7 @@
     "assets/whomark/og-hybrid.png": "8fabc6e5f758fb53249fdf57e3b958ba134fa02a3dcf0c145ff20419adc4c07f",
     "assets/whomark/sprite.svg": "d22271159edd910e33fefaf18f7a8f84eb53ef15ba0920f9faec0c8a33ba7b6a",
     "assets/whomark/whomark.js": "393b84f5bf5f46d3c1f0c05237b5d2c17985cfcf8b9d1aab2211adb91cfedf3e",
-    "factory-signin.js": "94ecee2233d1984efbac38ff896cf0187323891e253251df57604e4f9a42de95"
+    "factory-signin.js": "219642b2b363d1c280daa0474bd174831bf3f21050829ae152bb1057620040a3"
   },
   "keepFiles": [
     "takedown.js"
