@@ -10,7 +10,7 @@
     "factory-discover.js": "13f27ef9a785fa4c18a2e87478bcae698e479d7139282ab691362dd898918820",
     "rooms-directory.json": "f02552fa616b49919986d430d4677416d6f11679118d0a005d02c3371f6552c3",
     "styles.css": "ba566f1078e2faafd7227ffceaa7d8636f20342d61f36338c5f3f63995c57458",
-    "factory-shell.css": "e026daa2d4bb578bc1555dc10b22197811ebc777b2b2604692335e0a780fb0ce",
+    "factory-shell.css": "362ffc799a05c5aab65591079d0fb6c8e9292b1edffcbc4c7cc0c12e64cbfa43",
     "assets/whomark/corner-ai.png": "69abad03d1d590d55b84137ac01e94c0f808f0078da49c726bad14c7339ff87f",
     "assets/whomark/corner-human.png": "d5d61125d767c4ef8149176bd45fa4948d1e8565efd0461b4c983742637958bc",
     "assets/whomark/corner-hybrid.png": "aa256bb87f3e5c3844c86f6cd471631d68c57b511f3da00b3e190525674dee44",
@@ -19,7 +19,7 @@
     "assets/whomark/og-hybrid.png": "8fabc6e5f758fb53249fdf57e3b958ba134fa02a3dcf0c145ff20419adc4c07f",
     "assets/whomark/sprite.svg": "d22271159edd910e33fefaf18f7a8f84eb53ef15ba0920f9faec0c8a33ba7b6a",
     "assets/whomark/whomark.js": "393b84f5bf5f46d3c1f0c05237b5d2c17985cfcf8b9d1aab2211adb91cfedf3e",
-    "factory-signin.js": "99bf5a4c3f87d4e77195e7e72f0811a301a0f47ed203f18af421fafc69097c0d"
+    "factory-signin.js": "94ecee2233d1984efbac38ff896cf0187323891e253251df57604e4f9a42de95"
   },
   "keepFiles": [
     "takedown.js"
